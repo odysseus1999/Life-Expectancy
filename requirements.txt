@@ -1,0 +1,8 @@
+nicegui
+pandas
+numpy
+plotly
+xgboost
+lightgbm
+catboost
+scikit-learn
